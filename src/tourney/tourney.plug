@@ -4,3 +4,9 @@ Module = tourney
 
 [Documentation]
 Description = Maintain an elo rating system.
+
+[Python]
+Version = 3
+
+[Errbot]
+min = 6.1.0
